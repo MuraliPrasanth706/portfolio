@@ -3,7 +3,7 @@ export const profile = {
   shortName: "Murali Prasanth",
   title: "Software Engineer II",
   tagline:
-    "Full-stack engineer building multi-tenant SaaS across React, TypeScript, Node.js and Java.",
+    "Full-stack engineer building SaaS products with Node.js, TypeScript and React.",
   location: "Bengaluru, India",
   experienceYears: "4",
   email: "muraliprasanth706@gmail.com",
@@ -14,21 +14,21 @@ export const profile = {
     "https://www.linkedin.com/in/murali-prasanth-ponnusamy-640bb8210/",
   leetcode: "https://leetcode.com/u/MuraliPrasanth706/",
   leetcodeUsername: "MuraliPrasanth706",
-  resumeFile: "/resume/Murali_Prasanth_SDE2_Resume.pdf",
+  resumeFile: "/resume/Murali_Prasanth_Resume.pdf",
 } as const;
 
 export const hero = {
   /** Split so the second line can carry the one italic ember emphasis. */
-  headlineLead: "Between the interface",
-  headlineAccent: "and the infrastructure.",
+  headlineLead: "I own features from",
+  headlineAccent: "database to UI.",
   subheading:
-    "Full-stack engineer on multi-tenant SaaS. React and TypeScript on the front, Node.js and Java behind it — and an AI document pipeline that has processed over a thousand real applications.",
+    "Full-stack engineer with 4 years building SaaS for billing, customer support and education. REST and BFF design, authentication, Kafka event workflows, React performance, and production AI document automation.",
   roles: [
-    "React & TypeScript",
     "Node.js & Express",
-    "Java & Spring Boot",
-    "AI document pipelines",
+    "TypeScript & React",
+    "Next.js",
     "Kafka & Redis",
+    "Python & FastAPI",
     "Full Stack Engineer",
   ],
 };
@@ -36,25 +36,25 @@ export const hero = {
 /** The profile rendered as a typeset spec table beside the headline. */
 export const heroSpec: Array<{ label: string; value: string; status?: boolean }> = [
   { label: "Base", value: "Bengaluru, India" },
-  { label: "Exp", value: "Almost 4 years, product companies" },
-  { label: "Core", value: "React · TypeScript · Node.js · Java" },
-  { label: "Also", value: "Kafka · Redis · MySQL · AWS" },
-  { label: "Now", value: "AI document processing — GUS Education" },
+  { label: "Exp", value: "4 years, SaaS product companies" },
+  { label: "Core", value: "Node.js · TypeScript · React" },
+  { label: "Also", value: "Python · FastAPI · Kafka · Redis" },
+  { label: "Now", value: "AI admissions platform — GUS Education" },
   { label: "Status", value: "Open to new roles", status: true },
 ];
 
 export const about = {
   paragraphs: [
-    "I'm a full-stack engineer with almost four years on multi-tenant SaaS, working across both halves of the stack: React, TypeScript and Next.js on the front, REST APIs on Node.js and Java behind them, with MySQL, MongoDB and Redis underneath.",
-    "At Incresco I built an AI document-processing platform for GUS Education India. It pulls student applications out of the SIS, extracts document data with OpenAI Vision OCR, routes each application to an admission officer, and writes the result back after review. It has processed over 1,000 production applications at a 98% completion rate, running hourly with no manual data entry — plus a Chrome extension that diffs AI-extracted values against SIS records so an officer sees the mismatches before approving.",
-    "On the same team I own role-based access control for APEX (NP 360) — including a scoped External Organization Editor role that lets outside organizations join approval workflows without administrative or publishing rights — and the Redis caching layer behind high-volume quote listing. Before that, at OneBill, I built and owned a Node.js BFF that gave the React UI one stable contract over downstream Java microservices, led six billing modules off legacy GWT onto React, and built a Kafka-based SLA pipeline for support ticketing.",
-    "I care about the parts that decide whether a system holds: the API contract, the permission boundary, what gets cached, and what happens when the link expires mid-review. I also mentor a junior engineer through code reviews and day-to-day debugging.",
+    "I'm a full-stack engineer with four years building SaaS products for billing, customer support and education. I work mainly in Node.js, TypeScript and React, and I own features from the database through to the UI.",
+    "At Incresco I architected an AI admissions pipeline in Python and FastAPI for GUS Education India. It pulls applications from the SIS, extracts data from 21 document types with OpenAI Vision, and writes approved results back. It has processed over 1,000 applications at a 98% completion rate, removing three to five hours of manual data entry a day. Making the SIS sync and document access fault-tolerant — automatic retries and S3 link re-signing — cut failed syncs by 90%, and a Chrome extension that flags mismatches between extracted values and SIS records before approval halved review time from 40 minutes to 20.",
+    "Before that, at OneBill, I built and owned a Node.js/Express BFF that put the BSS and Self-Care modules behind one REST API for the React front end, serving 150+ business clients. I engineered a Kafka SLA pipeline for response, relief and resolution SLAs that automated reminders and escalations and cut breaches by 10–15%, and on Pricing Studio I built the reusable React components that six billing modules were moved onto, cutting bundle size by 30% and page load from 4.5s to 2.1s.",
+    "I care about the parts that decide whether a system holds up: API contracts, permission boundaries, what gets cached, and what happens when a dependency fails mid-request. I also mentor junior engineers through code reviews and day-to-day debugging.",
   ],
   highlights: [
-    "Almost 4 years shipping production SaaS",
-    "AI document processing at scale",
-    "Full-stack, React through Java",
-    "Performance, caching & reliability",
+    "4 years shipping production SaaS",
+    "Node.js, TypeScript and React",
+    "Event-driven workflows with Kafka",
+    "Production AI document automation",
   ],
 };
 
@@ -66,35 +66,39 @@ export type TechCategory = {
 export const techStack: TechCategory[] = [
   {
     title: "Languages",
-    items: ["JavaScript", "TypeScript", "Java"],
-  },
-  {
-    title: "Frontend",
-    items: ["React.js", "Next.js", "React Native", "Redux", "HTML5", "CSS3"],
+    items: ["TypeScript", "JavaScript", "Python"],
   },
   {
     title: "Backend",
-    items: ["Node.js", "Express.js", "Spring Boot", "Kafka", "REST APIs", "Microservices"],
+    items: ["Node.js", "Express", "FastAPI", "REST", "Kafka"],
   },
   {
-    title: "Databases",
-    items: ["MySQL", "MongoDB", "Redis"],
+    title: "Frontend",
+    items: [
+      "React",
+      "Next.js",
+      "Redux",
+      "TanStack Query",
+      "React Native",
+      "HTML5",
+      "CSS3",
+      "Webpack",
+      "Vite",
+    ],
   },
   {
-    title: "Cloud & DevOps",
-    items: ["AWS", "GitHub Actions", "Git"],
+    title: "Data & Cloud",
+    items: ["MySQL", "MongoDB", "Redis", "AWS", "Git", "GitHub Actions"],
   },
   {
-    title: "Testing",
-    items: ["Jest", "React Testing Library", "Playwright"],
-  },
-  {
-    title: "AI",
-    items: ["OpenAI Vision OCR", "LLM APIs", "Multi-Agent Pipelines", "OpenCV"],
-  },
-  {
-    title: "Tools",
-    items: ["Postman", "JIRA", "Claude Code", "GitHub Copilot"],
+    title: "Testing & AI",
+    items: [
+      "Jest",
+      "React Testing Library",
+      "Playwright",
+      "OpenAI Vision",
+      "LLM API integration",
+    ],
   },
 ];
 
@@ -119,30 +123,27 @@ export const experience: ExperienceEntry[] = [
     location: "Bengaluru, India",
     projects: [
       {
-        name: "AI Document Processing Platform — GUS Education India",
+        name: "AI Admissions Platform — GUS Education India",
         highlights: [
-          "OpenAI Vision OCR",
-          "SIS Integration",
+          "Python & FastAPI",
+          "OpenAI Vision",
+          "21 Document Types",
           "1,000+ Applications",
           "98% Completion",
-          "Hourly Automation",
           "Round-Robin Assignment",
-          "S3 Link Re-signing",
+          "Retries & S3 Re-signing",
           "Playwright Scraping",
           "Chrome Extension",
-          "21 Document Types",
         ],
       },
       {
-        name: "APEX (NP 360) — Expert & Quote Management",
+        name: "APEX — Expert & Quote Management",
         highlights: [
-          "Role Based Access Control",
-          "Least Privilege Roles",
+          "RBAC for 3 Roles",
+          "Scoped Partner Role",
           "Approval Workflows",
-          "REST API Design",
           "Redis Caching",
           "Search · Filter · Pagination",
-          "Mentoring",
         ],
       },
     ],
@@ -151,39 +152,28 @@ export const experience: ExperienceEntry[] = [
     company: "OneBill Software",
     role: "Software Engineer",
     duration: "Feb 2023 — Mar 2026",
-    location: "Bangalore, India",
+    location: "Bengaluru, India",
     projects: [
       {
-        name: "Self-Care & Shopping Cart — Node.js BFF & Authentication",
+        name: "Node.js BFF & Service Desk",
         highlights: [
-          "Node.js BFF Layer",
-          "Express",
-          "JWT & Refresh Tokens",
-          "Unified Auth Abstraction",
-          "Angular to React",
-          "Java Microservices",
+          "Node.js & Express BFF",
+          "One REST API",
+          "150+ Business Clients",
+          "Kafka SLA Pipeline",
+          "Reminders & Escalations",
+          "React Native — Android · iOS · Web",
+          "TanStack Query",
         ],
       },
       {
         name: "Pricing Studio — Core Billing Product",
         highlights: [
+          "10+ Reusable Components",
           "6 Modules GWT to React",
           "30% Smaller Bundle",
-          "Improved TTI",
-          "Context API & Hooks",
-          "RESTful Services",
-          "MySQL",
-        ],
-      },
-      {
-        name: "Service Desk — Support Ticketing",
-        highlights: [
-          "Kafka SLA Pipeline",
-          "MongoDB",
-          "Escalation Workflows",
-          "Dynamic Ticket Tagging",
-          "Redis Caching",
-          "10–15% Faster APIs",
+          "4.5s to 2.1s Load Time",
+          "Code Splitting & Memoization",
         ],
       },
     ],
@@ -201,50 +191,42 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "AI Document Processing Platform",
+    title: "AI Admissions Platform",
     description:
-      "Pulls student applications from the SIS, extracts document data with OpenAI Vision OCR, routes each one to an admission officer via a MySQL-backed round-robin engine, and writes the result back after review. 1,000+ production applications processed at 98% completion, running hourly with no manual data entry.",
-    tags: ["OpenAI Vision OCR", "Node.js", "MySQL", "Playwright", "AWS S3", "Chrome Extension"],
+      "An AI admissions pipeline in Python and FastAPI that pulls applications from the SIS, extracts data from 21 document types with OpenAI Vision, and writes approved results back. 1,000+ applications processed at 50+ a day and a 98% completion rate, removing 3–5 hours of manual data entry daily. Retries and S3 link re-signing cut failed syncs by 90%.",
+    tags: ["Python", "FastAPI", "OpenAI Vision", "MySQL", "AWS S3", "Playwright"],
     category: "AI",
     featured: true,
   },
   {
-    title: "APEX (NP 360)",
+    title: "APEX — Expert & Quote Management",
     description:
-      "Role-based access control for expert and quote management, including a scoped External Organization Editor role that brings outside organizations into approval workflows without administrative or publishing rights. Redis caching behind high-volume quote listing with search, filtering, sorting and pagination.",
-    tags: ["Java", "Spring Boot", "RBAC", "Redis", "REST APIs", "Multi-tenant"],
+      "Role-based access control across 3 roles, including a scoped partner role that let 5+ external organizations join approval workflows without admin rights. Redis caching on the high-traffic quote search, filter and pagination APIs removed repeated database queries.",
+    tags: ["RBAC", "Redis", "REST APIs", "Approval Workflows"],
     category: "Backend",
     featured: true,
   },
   {
-    title: "Node.js BFF & Authentication",
+    title: "Node.js BFF & Service Desk",
     description:
-      "A Backend-for-Frontend that handles authentication and orchestrates REST calls from the React UI to downstream Java microservices, giving the frontend one stable contract. Two auth mechanisms unified behind a single abstraction, then migrated to JWT with refresh tokens.",
-    tags: ["Node.js", "Express", "JWT", "Orchestration", "Angular to React"],
+      "A Node.js/Express Backend-for-Frontend unifying the BSS and Self-Care modules behind one REST API for the React front end, used by 150+ business clients. Includes a Kafka SLA pipeline tracking response, relief and resolution SLAs that automated reminders and escalations and cut breaches by 10–15%.",
+    tags: ["Node.js", "Express", "Kafka", "REST", "React Native", "TanStack Query"],
     category: "Backend",
     featured: true,
   },
   {
     title: "Pricing Studio",
     description:
-      "Led the migration of six core billing modules — Products, Taxes, Bundles, Discounts, Policies and Partners — from legacy GWT to React, with a reusable component architecture on Context API and custom hooks. Bundle size down 30% and TTI improved across 1,000+ real-world use cases.",
-    tags: ["React", "Context API", "Code Splitting", "REST APIs", "MySQL"],
+      "Built 10+ reusable React components and custom hooks that became the base for moving six billing modules off GWT, cutting new-screen build time by 30%. Introduced TanStack Query to remove 10% of duplicate API calls, and cut bundle size by 30% and page load from 4.5s to 2.1s.",
+    tags: ["React", "TanStack Query", "Code Splitting", "Webpack", "Performance"],
     category: "Web",
     featured: true,
   },
   {
-    title: "Service Desk",
+    title: "Smart Healthcare Appointments",
     description:
-      "Support ticketing with a dynamic tagging system for categorization and routing, and a Kafka-based SLA pipeline: scheduled jobs find expired SLA tasks in MongoDB and publish events, and consumers handle response, relief and resolution SLAs to trigger reminders, track breaches and run escalations.",
-    tags: ["Kafka", "MongoDB", "Redis", "SLA Automation", "Ticket Routing"],
-    category: "Backend",
-    featured: true,
-  },
-  {
-    title: "Smart Healthcare Appointment System",
-    description:
-      "A doctor web dashboard and a patient mobile app with live queue tracking and estimated consultation times — a working MVP built in three days using AI-assisted development.",
-    tags: ["React", "React Native", "Node.js", "PostgreSQL", "Queue Tracking"],
+      "A patient app showing live queue position and wait estimates so patients arrive near their turn, and a web dashboard for doctors to manage the day's queue in real time. MVP shipped in 3 days.",
+    tags: ["React", "React Native", "Node.js", "Queue Tracking"],
     category: "Mobile",
     link: "https://github.com/MuraliPrasanth706/hospital-admin",
     featured: true,
@@ -256,11 +238,11 @@ export const projects: Project[] = [
  * project above, rather than an unverifiable headcount.
  */
 export const achievements = [
-  { value: "1,000+", label: "applications processed — AI document platform" },
+  { value: "1,000+", label: "applications processed — AI admissions platform" },
   { value: "98%", label: "completion rate in production" },
-  { value: "83%", label: "shorter link revalidation window" },
+  { value: "90%", label: "fewer failed SIS syncs" },
+  { value: "150+", label: "business clients served by the BFF" },
   { value: "30%", label: "smaller JS bundle — Pricing Studio" },
-  { value: "10–15%", label: "faster APIs — Service Desk" },
 ];
 
 export const education = {
@@ -279,7 +261,7 @@ export const careerTimeline = [
 
 export const buildingSection = {
   title: "Building a Product",
-  subtitle: "Side projects in progress, and what is already in use",
+  subtitle: "A side project in development",
 };
 
 export type BuildingProductItem = {
@@ -294,18 +276,10 @@ export type BuildingProductItem = {
 export const buildingProducts: BuildingProductItem[] = [
   {
     name: "UGC Desk",
-    tagline: "A multi-tenant CRM for creators and brands.",
+    tagline: "A CRM for creators and brands.",
     description:
-      "The core CRM is built and in use. I built the authentication service and deal-stage management.",
-    status: "Core CRM in use — extending",
-    cta: "Launching soon",
-  },
-  {
-    name: "Offer Sprint",
-    tagline: "A Next.js web app on Neon Postgres.",
-    description:
-      "Built with Next.js and a Neon PostgreSQL database, deployed on Vercel.",
-    status: "Shipped on Vercel",
+      "Gives creators a stage-by-stage view of every brand deal, from pitch to payment, instead of scattered DMs, emails and spreadsheets — with deal details and brand outreach in one place.",
+    status: "In development",
     cta: "Launching soon",
   },
 ];

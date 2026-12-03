@@ -17,7 +17,13 @@ export function BuildingProduct() {
           className="mb-16"
         />
 
-        <div className="grid gap-5 md:grid-cols-2">
+        <div
+          className={
+            buildingProducts.length > 1
+              ? "grid gap-5 md:grid-cols-2"
+              : "grid max-w-2xl gap-5"
+          }
+        >
           {buildingProducts.map((item, i) => (
             <Reveal key={item.name ?? item.tagline} delay={i * 0.08}>
               <article className="flex h-full flex-col gap-5 rounded-xl border border-border-subtle bg-surface p-8">

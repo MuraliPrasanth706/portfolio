@@ -3,16 +3,45 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { Reveal } from "@/components/ui/reveal";
 import { Badge } from "@/components/ui/badge";
 
+/** Spelled out so the heading reads as prose rather than a figure. */
+const NUMBER_WORDS = [
+  "no",
+  "one",
+  "two",
+  "three",
+  "four",
+  "five",
+  "six",
+  "seven",
+  "eight",
+  "nine",
+  "ten",
+];
+
+function spell(n: number) {
+  return NUMBER_WORDS[n] ?? String(n);
+}
+
+function spellCapitalised(n: number) {
+  const word = spell(n);
+  return word.charAt(0).toUpperCase() + word.slice(1);
+}
+
 export function Experience() {
+  /* Counted from the data so the heading can never drift out of date. */
+  const companies = experience.length;
+  const systems = experience.reduce((total, entry) => total + entry.projects.length, 0);
+  const earliest = experience[experience.length - 1]?.duration.split(" — ")[0];
+
   return (
     <section id="experience" className="relative py-28 sm:py-36">
       <div className="mx-auto max-w-6xl px-6">
         <SectionHeading
           index="04"
           eyebrow="Experience"
-          title="Two companies,"
-          accent="five systems."
-          aside="Feb 2023 — Present"
+          title={`${spellCapitalised(companies)} companies,`}
+          accent={`${spell(systems)} systems.`}
+          aside={earliest ? `${earliest} — Present` : undefined}
           className="mb-16"
         />
 
